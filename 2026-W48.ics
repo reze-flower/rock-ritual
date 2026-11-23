@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rock Ritual//W48//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rock Ritual · 2026-W48
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+X-LIC-LOCATION:Asia/Shanghai
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-W48-night1@rock-ritual.local
+DTSTAMP:20261122T160200Z
+DTSTART;TZID=Asia/Shanghai:20261124T000000
+DTEND;TZID=Asia/Shanghai:20261124T002000
+SUMMARY;LANGUAGE=zh-CN:Rock Ritual W48 · Night 1（周二 00:00）— Th
+ e Glow
+DESCRIPTION;LANGUAGE=zh-CN:The Microphones — It Was Hot\, We Stayed in 
+ the Water / Night 1\n开始：周一 24:00（周二 00:00）\n听 The Pu
+ ll → The Glow（20:10）。\n问题：The Glow 后半段，你听见
+ 的是水、风，还是吉他？
+URL:https://reze-flower.github.io/rock-ritual/
+LOCATION:床边 / 耳机
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:10 分钟后：Rock Ritual W48 · Night 1（周二 00:00）
+ — The Glow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-W48-night2@rock-ritual.local
+DTSTAMP:20261122T160200Z
+DTSTART;TZID=Asia/Shanghai:20261125T000000
+DTEND;TZID=Asia/Shanghai:20261125T002000
+SUMMARY;LANGUAGE=zh-CN:Rock Ritual W48 · Night 2（周三 00:00）— (S
+ omething)
+DESCRIPTION;LANGUAGE=zh-CN:The Microphones — It Was Hot\, We Stayed in 
+ the Water / Night 2\n开始：周二 24:00（周三 00:00）\n听 Karl B
+ lau → Between Your Ear and the Other Ear（17:40）。\n问题：哪
+ 一首最像“一个人在房间里走来走去”？
+URL:https://reze-flower.github.io/rock-ritual/
+LOCATION:床边 / 耳机
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:10 分钟后：Rock Ritual W48 · Night 2（周三 00:00）
+ — (Something)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-W48-night3@rock-ritual.local
+DTSTAMP:20261122T160200Z
+DTSTART;TZID=Asia/Shanghai:20261126T000000
+DTEND;TZID=Asia/Shanghai:20261126T002000
+SUMMARY;LANGUAGE=zh-CN:Rock Ritual W48 · Night 3（周四 00:00）— Or
+ gans
+DESCRIPTION;LANGUAGE=zh-CN:The Microphones — It Was Hot\, We Stayed in 
+ the Water / Night 3\n开始：周三 24:00（周四 00:00）\n重听 The
+  Glow，再听 Organs（14:34）。\n问题：第二遍 The Glow，你
+ 更注意人声，还是背景里的杂音？
+URL:https://reze-flower.github.io/rock-ritual/
+LOCATION:床边 / 耳机
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:10 分钟后：Rock Ritual W48 · Night 3（周四 00:00）
+ — Organs
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-W48-review@rock-ritual.local
+DTSTAMP:20261122T160200Z
+DTSTART;TZID=Asia/Shanghai:20261129T000000
+DTEND;TZID=Asia/Shanghai:20261129T001500
+SUMMARY;LANGUAGE=zh-CN:Rock Ritual W48 · 回顾（周日 00:00）— 把
+ 这一周收起来
+DESCRIPTION;LANGUAGE=zh-CN:开始：周六 24:00（周日 00:00）\n3 分
+ 钟回顾：1–5 星、最爱的一首、一个瞬间、下周方向。
+ \n在周卡里生成回顾码，复制回 DSH。
+URL:https://reze-flower.github.io/rock-ritual/
+LOCATION:床边 / 耳机
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:10 分钟后：Rock Ritual W48 · 回顾（周日 00:00）—
+  把这一周收起来
+END:VALARM
+END:VEVENT
+END:VCALENDAR
