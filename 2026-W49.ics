@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rock Ritual//W49//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rock Ritual · 2026-W49
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+X-LIC-LOCATION:Asia/Shanghai
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-W49-night1@rock-ritual.local
+DTSTAMP:20261130T121732Z
+DTSTART;TZID=Asia/Shanghai:20261201T000000
+DTEND;TZID=Asia/Shanghai:20261201T002000
+SUMMARY;LANGUAGE=zh-CN:Rock Ritual W49 · Night 1（周二 00:00）— Fa
+ de into You
+DESCRIPTION;LANGUAGE=zh-CN:Mazzy Star — So Tonight That I Might See / N
+ ight 1\\n开始：周一 24:00（周二 00:00）\\n听 Fade into You →
+  Five String Serenade（19:53）。\\n问题：哪一首最像“海面
+ 很静，但下面有暗流”？
+URL:https://reze-flower.github.io/rock-ritual/
+LOCATION:床边 / 耳机
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:10 分钟后：Rock Ritual W49 · Night 1（周二 00:00）
+ — Fade into You
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-W49-night2@rock-ritual.local
+DTSTAMP:20261130T121732Z
+DTSTART;TZID=Asia/Shanghai:20261202T000000
+DTEND;TZID=Asia/Shanghai:20261202T002000
+SUMMARY;LANGUAGE=zh-CN:Rock Ritual W49 · Night 2（周三 00:00）— Bl
+ ue Light
+DESCRIPTION;LANGUAGE=zh-CN:Mazzy Star — So Tonight That I Might See / N
+ ight 2\\n开始：周二 24:00（周三 00:00）\\n听 Blue Light → Wa
+ sted（18:48）。\\n问题：哪一首的节奏最像“慢慢下沉”
+ ，哪一首还在往前走？
+URL:https://reze-flower.github.io/rock-ritual/
+LOCATION:床边 / 耳机
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:10 分钟后：Rock Ritual W49 · Night 2（周三 00:00）
+ — Blue Light
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-W49-night3@rock-ritual.local
+DTSTAMP:20261130T121732Z
+DTSTART;TZID=Asia/Shanghai:20261203T000000
+DTEND;TZID=Asia/Shanghai:20261203T002000
+SUMMARY;LANGUAGE=zh-CN:Rock Ritual W49 · Night 3（周四 00:00）— In
+ to Dust
+DESCRIPTION;LANGUAGE=zh-CN:Mazzy Star — So Tonight That I Might See / N
+ ight 3\\n开始：周三 24:00（周四 00:00）\\n听 Into Dust → So 
+ Tonight That I Might See，再重听 Mary of Silence（18:57）。\\n问
+ 题：Into Dust 里，你听见的是告别，还是只是房间空了
+ ？
+URL:https://reze-flower.github.io/rock-ritual/
+LOCATION:床边 / 耳机
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:10 分钟后：Rock Ritual W49 · Night 3（周四 00:00）
+ — Into Dust
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-W49-review@rock-ritual.local
+DTSTAMP:20261130T121732Z
+DTSTART;TZID=Asia/Shanghai:20261206T000000
+DTEND;TZID=Asia/Shanghai:20261206T001500
+SUMMARY;LANGUAGE=zh-CN:Rock Ritual W49 · 回顾（周日 00:00）— 把
+ 这一周收起来
+DESCRIPTION;LANGUAGE=zh-CN:开始：周六 24:00（周日 00:00）\\n3 
+ 分钟回顾：1–5 星、最爱的一首、一个瞬间、下周方向
+ 。\\n在周卡里生成回顾码，复制回 DSH。
+URL:https://reze-flower.github.io/rock-ritual/
+LOCATION:床边 / 耳机
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:10 分钟后：Rock Ritual W49 · 回顾（周日 00:00）—
+  把这一周收起来
+END:VALARM
+END:VEVENT
+END:VCALENDAR
