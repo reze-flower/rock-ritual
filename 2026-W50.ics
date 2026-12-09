@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rock Ritual//Week 50//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rock Ritual · Week 50
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:rock-ritual-2026-W50-n1@local
+DTSTAMP:20261209T125151Z
+DTSTART;TZID=Asia/Shanghai:20261210T000000
+DTEND;TZID=Asia/Shanghai:20261210T002000
+SUMMARY:Rock Ritual W50 · Night 1｜Cat Power — Moon Pix
+DESCRIPTION:American Flag / He Turns Down / No Sense / Say。先听人声有多近，房间有多大。
+URL:https://reze-flower.github.io/rock-ritual/
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Rock Ritual W50 · Night 1｜Cat Power — Moon Pix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-ritual-2026-W50-n2@local
+DTSTAMP:20261209T125151Z
+DTSTART;TZID=Asia/Shanghai:20261211T000000
+DTEND;TZID=Asia/Shanghai:20261211T002000
+SUMMARY:Rock Ritual W50 · Night 2｜Cat Power — Moon Pix
+DESCRIPTION:Metal Heart / Back of Your Head / Moonshiner / You May Know Him。听安静和爆发怎么换气。
+URL:https://reze-flower.github.io/rock-ritual/
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Rock Ritual W50 · Night 2｜Cat Power — Moon Pix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-ritual-2026-W50-n3@local
+DTSTAMP:20261209T125151Z
+DTSTART;TZID=Asia/Shanghai:20261212T000000
+DTEND;TZID=Asia/Shanghai:20261212T002000
+SUMMARY:Rock Ritual W50 · Night 3｜Cat Power — Moon Pix
+DESCRIPTION:Colors and the Kids / Cross Bones Style / Peking Saint。听钢琴和鼓怎么把悲伤变成节奏。
+URL:https://reze-flower.github.io/rock-ritual/
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Rock Ritual W50 · Night 3｜Cat Power — Moon Pix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-ritual-2026-W50-review@local
+DTSTAMP:20261209T125151Z
+DTSTART;TZID=Asia/Shanghai:20261213T000000
+DTEND;TZID=Asia/Shanghai:20261213T001500
+SUMMARY:Rock Ritual W50 · 回顾｜Cat Power — Moon Pix
+DESCRIPTION:打分、选最爱、写一句；打开页面生成回顾码发回 DSH。
+URL:https://reze-flower.github.io/rock-ritual/
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Rock Ritual W50 · 回顾｜Cat Power — Moon Pix
+END:VALARM
+END:VEVENT
+END:VCALENDAR
