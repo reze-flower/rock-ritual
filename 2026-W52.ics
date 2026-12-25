@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rock Ritual//Week 52//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rock Ritual · Week 52
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:rock-ritual-2026-W52-n1@local
+DTSTAMP:20261225T035749Z
+DTSTART;TZID=Asia/Shanghai:20261225T230000
+DTEND;TZID=Asia/Shanghai:20261225T232300
+SUMMARY:Rock Ritual W52 · Night 1｜Miles Davis — Kind of Blue
+DESCRIPTION:So What / Freddie Freeloader。先听贝斯抛出的两个音，再听小号、两把萨克斯和钢琴怎么接话。计时器选第1晚（23分钟）。
+URL:https://reze-flower.github.io/rock-ritual/
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Rock Ritual W52 · Night 1｜Miles Davis — Kind of Blue
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-ritual-2026-W52-n2@local
+DTSTAMP:20261225T035749Z
+DTSTART;TZID=Asia/Shanghai:20261226T230000
+DTEND;TZID=Asia/Shanghai:20261226T232000
+SUMMARY:Rock Ritual W52 · Night 2｜Miles Davis — Kind of Blue
+DESCRIPTION:Blue in Green / All Blues。听慢下来的夜曲，再听 6/8 拍怎么走起来。计时器选第2晚（20分钟）。
+URL:https://reze-flower.github.io/rock-ritual/
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Rock Ritual W52 · Night 2｜Miles Davis — Kind of Blue
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-ritual-2026-W52-n3@local
+DTSTAMP:20261225T035749Z
+DTSTART;TZID=Asia/Shanghai:20261227T230000
+DTEND;TZID=Asia/Shanghai:20261227T232400
+SUMMARY:Rock Ritual W52 · Night 3｜Miles Davis — Kind of Blue
+DESCRIPTION:Flamenco Sketches，再从前面四首里挑一首重听。听五个音阶怎么轮流展开。计时器选第3晚（24分钟）。
+URL:https://reze-flower.github.io/rock-ritual/
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Rock Ritual W52 · Night 3｜Miles Davis — Kind of Blue
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-ritual-2026-W52-review@local
+DTSTAMP:20261225T035749Z
+DTSTART;TZID=Asia/Shanghai:20261227T232500
+DTEND;TZID=Asia/Shanghai:20261227T232800
+SUMMARY:Rock Ritual W52 · 回顾｜Miles Davis — Kind of Blue
+DESCRIPTION:听完第三晚别急着睡：打分、选最爱、写一句；打开页面生成回顾码发回 DSH。
+URL:https://reze-flower.github.io/rock-ritual/
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Rock Ritual W52 · 回顾｜Miles Davis — Kind of Blue
+END:VALARM
+END:VEVENT
+END:VCALENDAR
