@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f2e8d5">
 <meta name="robots" content="noindex,nofollow">
-<title>本周专辑 · Cat Power — Moon Pix</title>
+<title>本周专辑 · Miles Davis — Kind of Blue</title>
 <style>
   :root{
     --paper:#f2e8d5;
@@ -526,18 +526,62 @@
 
 <style>
 @media screen {
-  .cover{background:linear-gradient(165deg,#f4efe2 0%,#d7e4e3 32%,#8fa9b2 62%,#334a58 100%)}
-  .sun{background:radial-gradient(circle at 45% 38%,#fffdf2 0 12%,#e4ece7 36%,#9bb3b7 66%,#3c5964 100%);
-       box-shadow:0 0 0 1px rgba(20,35,43,.22),0 0 80px rgba(255,253,242,.35)}
-  .cover-type{font-size:clamp(2.4rem,11.4vw,5rem);line-height:.82;letter-spacing:-.02em;bottom:28%;
-              color:#20323c;mix-blend-mode:normal;text-shadow:0 1px 0 rgba(255,253,242,.25)}
-  .cover-sub{font-size:clamp(.56rem,2.1vw,.68rem);letter-spacing:.22em;color:#20323c}
-  .cover-meta{color:rgba(32,50,60,.78)}
+  :root{
+    --ink:#111a28;
+    --muted:#5b6574;
+    --accent:#1f4f8f;
+    --accent-dark:#173a6b;
+    --acid:#e2c27a;
+    --line:rgba(17,26,40,.16);
+    --line-strong:rgba(17,26,40,.34);
+  }
+  body{
+    background:
+      radial-gradient(1200px 700px at 85% -10%, rgba(120,150,200,.26), transparent 60%),
+      radial-gradient(900px 600px at -10% 20%, rgba(31,79,143,.10), transparent 55%),
+      var(--paper);
+  }
+  .btn.primary:hover{background:#1b2638}
+  .prompt{background:rgba(226,194,122,.20)}
+  .timer{background:rgba(15,23,36,.96)}
+  .review{background:#0f1724}
+  .timer .btn.primary:hover,.review .btn.primary:hover{background:#f0d595}
+  .cover{
+    background:
+      radial-gradient(circle at 28% 22%, #3b7ab8 0%, #1f5596 30%, #103766 62%, #071d3c 100%);
+    border:1px solid rgba(244,241,230,.22);
+    box-shadow:0 22px 60px rgba(10,26,50,.45);
+  }
+  .cover::after{border-color:rgba(244,241,230,.26)}
+  .cover-top{
+    position:absolute;left:8%;top:8%;
+    font-size:clamp(.58rem,2.1vw,.7rem);
+    letter-spacing:.3em;font-weight:700;
+    color:#e2c27a;text-transform:uppercase;
+  }
+  .cover-type{
+    left:8%;right:auto;bottom:15%;text-align:left;
+    font-weight:800;
+    font-size:clamp(2.4rem,11vw,4.6rem);line-height:.9;letter-spacing:-.015em;
+    color:#f5f0e2;mix-blend-mode:normal;
+    text-shadow:0 2px 18px rgba(4,14,30,.55);
+  }
+  .cover-sub{display:none}
+  .cover-meta{left:8%;right:auto;bottom:6.5%;color:rgba(244,241,230,.72);letter-spacing:.14em}
+  .trumpet{position:absolute;left:8%;top:9%;width:84%;height:auto;overflow:visible}
+  .timer-label select{
+    font:inherit;color:var(--acid);background:transparent;
+    border:1px solid rgba(226,194,122,.45);border-radius:999px;
+    padding:2px 8px;margin-left:4px;cursor:pointer;
+  }
+  .timer-label select option{color:#111a28;background:#fbf6e9}
 }
 @media print {
-  .cover{background:linear-gradient(165deg,#f4efe2 0%,#d7e4e3 32%,#8fa9b2 62%,#334a58 100%)}
-  .cover-type{font-size:2rem!important;line-height:1.0;letter-spacing:-.02em;color:#20323c;text-shadow:none}
-  .cover-sub,.cover-meta{color:#20323c}
+  .cover{background:linear-gradient(160deg,#1f5596 0%,#0d2f5e 60%,#071d3c 100%)}
+  .cover-top{color:#e2c27a}
+  .cover-type{font-size:1.9rem!important;line-height:.95;letter-spacing:-.01em;color:#f5f0e2;text-shadow:none}
+  .cover-sub,.cover-meta{color:#f5f0e2}
+  .trumpet{display:block}
 }
 </style>
 </head>
@@ -545,40 +589,81 @@
 
 <header class="hero wrap">
   <div class="hero-top">
-    <div class="eyebrow">Rock Ritual · Week 50</div>
-    <div class="stamp">2026.12.10—12.13</div>
+    <div class="eyebrow">Rock Ritual · Week 52</div>
+    <div class="stamp">2026.12.25—12.28</div>
   </div>
 
-  <div class="cover" aria-label="Cat Power, Moon Pix, 1998">
-    <div class="sun"></div>
-    <div class="cover-type">CAT<br>POWER</div>
-    <div class="cover-sub">MOON PIX</div>
-    <div class="cover-meta">1998 · MATADOR · 46:19</div>
+  <div class="cover" aria-label="Miles Davis, Kind of Blue, 1959">
+    <svg class="trumpet" viewBox="0 0 460 220" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fbeab4"/>
+          <stop offset=".38" stop-color="#e2b65e"/>
+          <stop offset=".7" stop-color="#b47a28"/>
+          <stop offset="1" stop-color="#8a5a1c"/>
+        </linearGradient>
+        <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#9cc8f2" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#9cc8f2" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <circle cx="118" cy="108" r="118" fill="url(#glow)"/>
+      <g transform="rotate(-15 230 110)">
+        <rect x="54" y="100" width="276" height="17" rx="8.5" fill="url(#brass)"/>
+        <path d="M14 104 L54 103 L54 114 L14 113 Z" fill="#d9a94e"/>
+        <path d="M6 101 L20 103 L20 114 L6 116 Z" fill="#f3d58f"/>
+        <path d="M322 98 C352 92 384 72 422 46 C440 92 440 128 422 174 C384 148 352 128 322 119 Z" fill="url(#brass)"/>
+        <ellipse cx="422" cy="110" rx="11" ry="64" fill="#a56d22"/>
+        <ellipse cx="423" cy="110" rx="6.5" ry="53" fill="#5e3a10"/>
+        <g fill="url(#brass)">
+          <rect x="160" y="74" width="17" height="46" rx="8"/>
+          <rect x="188" y="74" width="17" height="46" rx="8"/>
+          <rect x="216" y="74" width="17" height="46" rx="8"/>
+        </g>
+        <g fill="#f0d58f">
+          <circle cx="168.5" cy="66" r="8"/>
+          <circle cx="196.5" cy="66" r="8"/>
+          <circle cx="224.5" cy="66" r="8"/>
+        </g>
+        <g fill="#d9a94e">
+          <rect x="165.5" y="70" width="6" height="8"/>
+          <rect x="193.5" y="70" width="6" height="8"/>
+          <rect x="221.5" y="70" width="6" height="8"/>
+        </g>
+        <path d="M72 117 L72 140 Q72 150 82 150 L104 150 Q114 150 114 140 L114 117" fill="none" stroke="url(#brass)" stroke-width="7" stroke-linecap="round"/>
+        <path d="M170 119 L170 150 Q170 160 180 160 L198 160 Q208 160 208 150 L208 119" fill="none" stroke="url(#brass)" stroke-width="6.5" stroke-linecap="round"/>
+        <path d="M222 119 L222 150 Q222 160 232 160 L250 160 Q260 160 260 150 L260 119" fill="none" stroke="url(#brass)" stroke-width="6.5" stroke-linecap="round"/>
+        <rect x="60" y="102.5" width="262" height="3" rx="1.5" fill="#fff6d8" opacity=".6"/>
+      </g>
+    </svg>
+    <div class="cover-top">Miles Davis</div>
+    <div class="cover-type">KIND<br>OF BLUE</div>
+    <div class="cover-meta">1959 · COLUMBIA · 45:34</div>
   </div>
 
-  <h1>半夜醒来，<br>把门打开。</h1>
+  <h1>把灯调暗，<br>让蓝色进来。</h1>
   <p class="lede">
-    Cat Power 的《Moon Pix》。1998 年的第四张专辑：Chan Marshall 的声音贴着麦克风，
-    吉他、钢琴、Dirty Three 的鼓和贝斯都留出空白。它在南卡罗来纳的噩梦之后写成，
-    在墨尔本录成；不靠雾墙，靠一个人半夜在房间里唱歌。每晚 20 分钟，关灯。
+    Miles Davis 的《Kind of Blue》。1959 年 8 月 17 日由 Columbia 发行，45:34，五首曲子。
+    这周先离开摇滚一下：没有主唱，没有副歌，一支六重奏靠几组音阶和彼此的呼吸即兴。
+    它在两个录音日里录成，却被很多人看作爵士史上最重要的一张。三晚，每晚上限 24 分钟，关灯，戴耳机。
   </p>
   <div class="chips">
-    <span class="chip">46:19</span>
-    <span class="chip">3 个听夜</span>
-    <span class="chip">每晚 20 分钟</span>
+    <span class="chip">45:34</span>
+    <span class="chip">5 首 · 3 个听夜</span>
+    <span class="chip">每晚 20–24 分钟</span>
     <span class="chip">耳机 / 关灯</span>
   </div>
   <div class="hero-actions">
     <a class="btn primary" href="#night-1">开始第一晚</a>
-    <a class="btn ghost" href="https://music.163.com/#/search/m/?s=Cat%20Power%20Moon%20Pix&amp;type=1" target="_blank" rel="noopener">在网易云打开专辑</a>
+    <a class="btn ghost" href="https://music.163.com/#/search/m/?s=Miles%20Davis%20Kind%20of%20Blue&amp;type=1" target="_blank" rel="noopener">在网易云打开专辑</a>
   </div>
 </header>
 
-<section class="timer" aria-label="20 分钟计时器">
+<section class="timer" aria-label="今晚的听歌计时器">
   <div class="timer-inner">
     <div class="timer-left">
-      <div class="timer-time" id="timer-time">20:00</div>
-      <div class="timer-label">今晚的 20 分钟</div>
+      <div class="timer-time" id="timer-time">23:00</div>
+      <div class="timer-label">今晚 <select id="timer-preset" aria-label="选择今晚的计时长度"><option value="23" selected>第1晚 23′</option><option value="20">第2晚 20′</option><option value="24">第3晚 24′</option></select></div>
     </div>
     <div class="timer-actions">
       <button class="btn primary" id="timer-toggle" type="button">开始</button>
@@ -592,7 +677,7 @@
 <main class="wrap">
   <div class="how" aria-label="怎么用">
     <div><b>2′</b><span>读一眼背景，不查资料。</span></div>
-    <div><b>18′</b><span>按顺序听，别切歌。</span></div>
+    <div><b>21′</b><span>按顺序听，别切歌。</span></div>
     <div><b>1′</b><span>写一句，然后睡。</span></div>
   </div>
 
@@ -600,146 +685,104 @@
     <article class="night" id="night-1" data-night="n1" data-night-label="NIGHT 01 / 03">
       <div class="night-head">
         <div>
-          <div class="kicker">周四 12/10 · 00:00 · 夜半</div>
-          <h2>American Flag</h2>
+          <div class="kicker">周五 12/25 · 23:00 · 夜蓝</div>
+          <h2>So What</h2>
         </div>
-        <span class="pill">17:23</span>
+        <span class="pill">19:08</span>
       </div>
-      <p class="night-desc">前四首。American Flag 的鼓是倒放的 Beastie Boys 采样；He Turns Down 有长笛；No Sense 和 Say 把雷声、空白放进来。先听 Chan 的声音有多近，再听房间有多大。</p>
+      <p class="night-desc">先听两首，都是九分多钟。So What 开头是一问一答：贝斯抛出两个音，乐队齐声接住，然后小号、两把萨克斯和钢琴轮流走出来。Freddie Freeloader 是十二小节布鲁斯，钢琴换成了 Wynton Kelly。今晚别数拍子，先听谁在说话、谁在留白。</p>
 
       <div class="tracks">
         <div class="track">
-          <input type="checkbox" data-track="n1t1" aria-label="标记 American Flag 已听">
+          <input type="checkbox" data-track="n1t1" aria-label="标记 So What 已听">
           <span class="num">01</span>
-          <span class="title">American Flag</span>
-          <span class="dur">3:30</span>
-          <a class="listen" href="https://music.163.com/#/search/m/?s=Cat%20Power%20American%20Flag&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 American Flag">听</a>
+          <span class="title">So What</span>
+          <span class="dur">9:22</span>
+          <a class="listen" href="https://music.163.com/#/search/m/?s=Miles%20Davis%20So%20What&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Miles Davis So What">听</a>
         </div>
         <div class="track">
-          <input type="checkbox" data-track="n1t2" aria-label="标记 He Turns Down 已听">
+          <input type="checkbox" data-track="n1t2" aria-label="标记 Freddie Freeloader 已听">
           <span class="num">02</span>
-          <span class="title">He Turns Down</span>
-          <span class="dur">5:39</span>
-          <a class="listen" href="https://music.163.com/#/search/m/?s=Cat%20Power%20He%20Turns%20Down&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 He Turns Down">听</a>
-        </div>
-        <div class="track">
-          <input type="checkbox" data-track="n1t3" aria-label="标记 No Sense 已听">
-          <span class="num">03</span>
-          <span class="title">No Sense</span>
-          <span class="dur">4:50</span>
-          <a class="listen" href="https://music.163.com/#/search/m/?s=Cat%20Power%20No%20Sense&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 No Sense">听</a>
-        </div>
-        <div class="track">
-          <input type="checkbox" data-track="n1t4" aria-label="标记 Say 已听">
-          <span class="num">04</span>
-          <span class="title">Say</span>
-          <span class="dur">3:24</span>
-          <a class="listen" href="https://music.163.com/#/search/m/?s=Cat%20Power%20Say&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Say">听</a>
+          <span class="title">Freddie Freeloader</span>
+          <span class="dur">9:46</span>
+          <a class="listen" href="https://music.163.com/#/search/m/?s=Miles%20Davis%20Freddie%20Freeloader&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Miles Davis Freddie Freeloader">听</a>
         </div>
       </div>
 
       <div class="night-foot">
-        <div class="progress" data-progress="n1"><b>0/4</b> 已听</div>
+        <div class="progress" data-progress="n1"><b>0/2</b> 已听</div>
         <label class="note-label">今晚一句（不用完整）
-          <textarea data-note="n1" rows="2" placeholder="比如：American Flag 的鼓像从墙里传过来。"></textarea>
+          <textarea data-note="n1" rows="2" placeholder="比如：小号吹完一个音，鼓刷才轻轻扫一下。"></textarea>
         </label>
       </div>
-      <div class="prompt"><strong>带着这个问题</strong>这四首里，哪一首最像“半夜醒来，不知道自己在哪”？</div>
+      <div class="prompt"><strong>带着这个问题</strong>这九分钟里，你是在等旋律，还是在听他们怎么接话？</div>
     </article>
 
     <article class="night" id="night-2" data-night="n2" data-night-label="NIGHT 02 / 03">
       <div class="night-head">
         <div>
-          <div class="kicker">周五 12/11 · 00:00 · 金属心</div>
-          <h2>Metal Heart</h2>
+          <div class="kicker">周六 12/26 · 23:00 · 呼吸</div>
+          <h2>Blue in Green</h2>
         </div>
-        <span class="pill">15:21</span>
+        <span class="pill">17:00</span>
       </div>
-      <p class="night-desc">四首。Metal Heart 是这张的中心：吉他、鼓、Chan 的声音一路顶上来；Back of Your Head 是短的、干的；Moonshiner 是传统歌；You May Know Him 只有两分多。今晚听“安静”和“爆发”怎么在同一张专辑里换气。</p>
+      <p class="night-desc">两首，一短一长。Blue in Green 只有五分多钟，是整张最慢、最像夜曲的一首：Miles 的小号先吹出旋律，Coltrane 的萨克斯和 Bill Evans 的钢琴各自展开，Cannonball 没有上场。接着 All Blues 换成 6/8 拍：贝斯在底下走，鼓刷在扫，小号加了弱音器。听完短的，再把自己交给长的。</p>
 
       <div class="tracks">
         <div class="track">
-          <input type="checkbox" data-track="n2t5" aria-label="标记 Metal Heart 已听">
-          <span class="num">05</span>
-          <span class="title">Metal Heart</span>
-          <span class="dur">4:02</span>
-          <a class="listen" href="https://music.163.com/#/search/m/?s=Cat%20Power%20Metal%20Heart&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Metal Heart">听</a>
+          <input type="checkbox" data-track="n2t3" aria-label="标记 Blue in Green 已听">
+          <span class="num">03</span>
+          <span class="title">Blue in Green</span>
+          <span class="dur">5:27</span>
+          <a class="listen" href="https://music.163.com/#/search/m/?s=Miles%20Davis%20Blue%20in%20Green&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Miles Davis Blue in Green">听</a>
         </div>
         <div class="track">
-          <input type="checkbox" data-track="n2t6" aria-label="标记 Back of Your Head 已听">
-          <span class="num">06</span>
-          <span class="title">Back of Your Head</span>
-          <span class="dur">3:43</span>
-          <a class="listen" href="https://music.163.com/#/search/m/?s=Cat%20Power%20Back%20of%20Your%20Head&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Back of Your Head">听</a>
-        </div>
-        <div class="track">
-          <input type="checkbox" data-track="n2t7" aria-label="标记 Moonshiner 已听">
-          <span class="num">07</span>
-          <span class="title">Moonshiner</span>
-          <span class="dur">4:50</span>
-          <a class="listen" href="https://music.163.com/#/search/m/?s=Cat%20Power%20Moonshiner&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Moonshiner">听</a>
-        </div>
-        <div class="track">
-          <input type="checkbox" data-track="n2t8" aria-label="标记 You May Know Him 已听">
-          <span class="num">08</span>
-          <span class="title">You May Know Him</span>
-          <span class="dur">2:46</span>
-          <a class="listen" href="https://music.163.com/#/search/m/?s=Cat%20Power%20You%20May%20Know%20Him&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 You May Know Him">听</a>
+          <input type="checkbox" data-track="n2t4" aria-label="标记 All Blues 已听">
+          <span class="num">04</span>
+          <span class="title">All Blues</span>
+          <span class="dur">11:33</span>
+          <a class="listen" href="https://music.163.com/#/search/m/?s=Miles%20Davis%20All%20Blues&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Miles Davis All Blues">听</a>
         </div>
       </div>
 
       <div class="night-foot">
-        <div class="progress" data-progress="n2"><b>0/4</b> 已听</div>
+        <div class="progress" data-progress="n2"><b>0/2</b> 已听</div>
         <label class="note-label">今晚一句（不用完整）
-          <textarea data-note="n2" rows="2" placeholder="比如：副歌没有变响，但她像把门推开了。"></textarea>
+          <textarea data-note="n2" rows="2" placeholder="比如：All Blues 的鼓刷一响，我整个人跟着摇起来了。"></textarea>
         </label>
       </div>
-      <div class="prompt"><strong>带着这个问题</strong>Metal Heart 的“爆发”是音量，还是她声音里的东西？</div>
+      <div class="prompt"><strong>带着这个问题</strong>从 Blue in Green 的慢，到 All Blues 的走，房间里的空气变了吗？</div>
     </article>
 
     <article class="night" id="night-3" data-night="n3" data-night-label="NIGHT 03 / 03">
       <div class="night-head">
         <div>
-          <div class="kicker">周六 12/12 · 00:00 · 收束</div>
-          <h2>Colors and the Kids</h2>
+          <div class="kicker">周日 12/27 · 23:00 · 收束</div>
+          <h2>Flamenco Sketches</h2>
         </div>
-        <span class="pill">13:35</span>
+        <span class="pill">9:26 + 重听</span>
       </div>
-      <p class="night-desc">最后三首。Colors and the Kids 是整张唯一以钢琴为主的歌，6 分 35 秒；Cross Bones Style 有非洲孩子的故事和鼓；Peking Saint 两分半收尾。今晚听钢琴和鼓怎么把“悲伤”变成节奏。</p>
+      <p class="night-desc">最后一首，只有一首。Flamenco Sketches 没有固定的旋律：五个音阶，每个独奏者想吹多久就吹多久，吹完一个再交给下一个。听完别急着关，从前面四首里挑一首重听——今晚音乐大约 15 到 21 分钟，计时器选第 3 晚（24 分钟）。然后让唱片停在那里。</p>
 
       <div class="tracks">
         <div class="track">
-          <input type="checkbox" data-track="n3t9" aria-label="标记 Colors and the Kids 已听">
-          <span class="num">09</span>
-          <span class="title">Colors and the Kids</span>
-          <span class="dur">6:35</span>
-          <a class="listen" href="https://music.163.com/#/search/m/?s=Cat%20Power%20Colors%20and%20the%20Kids&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Colors and the Kids">听</a>
-        </div>
-        <div class="track">
-          <input type="checkbox" data-track="n3t10" aria-label="标记 Cross Bones Style 已听">
-          <span class="num">10</span>
-          <span class="title">Cross Bones Style</span>
-          <span class="dur">4:32</span>
-          <a class="listen" href="https://music.163.com/#/search/m/?s=Cat%20Power%20Cross%20Bones%20Style&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Cross Bones Style">听</a>
-        </div>
-        <div class="track">
-          <input type="checkbox" data-track="n3t11" aria-label="标记 Peking Saint 已听">
-          <span class="num">11</span>
-          <span class="title">Peking Saint</span>
-          <span class="dur">2:28</span>
-          <a class="listen" href="https://music.163.com/#/search/m/?s=Cat%20Power%20Peking%20Saint&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Peking Saint">听</a>
+          <input type="checkbox" data-track="n3t5" aria-label="标记 Flamenco Sketches 已听">
+          <span class="num">05</span>
+          <span class="title">Flamenco Sketches</span>
+          <span class="dur">9:26</span>
+          <a class="listen" href="https://music.163.com/#/search/m/?s=Miles%20Davis%20Flamenco%20Sketches&amp;type=1" target="_blank" rel="noopener" aria-label="在网易云搜索 Miles Davis Flamenco Sketches">听</a>
         </div>
       </div>
 
       <div class="night-foot">
-        <div class="progress" data-progress="n3"><b>0/3</b> 已听</div>
-        <label class="note-label">今晚三行（这张专辑在讲什么 / 哪一刻走神 / 还会再听哪首）
-          <textarea data-note="n3" rows="3" placeholder="1. 这张专辑在讲……
-2. 我走神的一刻是……
+        <div class="progress" data-progress="n3"><b>0/1</b> 已听</div>
+        <label class="note-label">今晚三行（这张专辑给你的感觉 / 哪一刻走神或起鸡皮疙瘩 / 还会再听哪首）
+          <textarea data-note="n3" rows="3" placeholder="1. 这张专辑给我的感觉是……
+2. 我走神 / 起鸡皮疙瘩的一刻是……
 3. 我还会再听……"></textarea>
         </label>
       </div>
-      <div class="prompt"><strong>带着这个问题</strong>Colors and the Kids 里，你听见的是告别，还是有人终于坐下来？</div>
+      <div class="prompt"><strong>带着这个问题</strong>Flamenco Sketches 里，你是什么时候开始不知道时间了？</div>
     </article>
 
   </section>
@@ -748,12 +791,12 @@
     <details open>
       <summary>2 分钟背景：这张专辑是怎么来的</summary>
       <div class="bg-body">
-        <p><strong>Cat Power</strong> 是 Chan Marshall 的个人项目。<em>Moon Pix</em> 是第四张专辑，1998 年 9 月 22 日由 Matador 发行，46:19，11 首。1997 年秋天，她在南卡罗来纳的农场独自经历了一次幻觉/噩梦：她听见田野里有人叫她，觉得黑暗的东西在撞窗户，于是抓起吉他，把接下来的一个小时录进磁带——其中几段变成了这张专辑的歌。</p>
+        <p><strong>Miles Davis</strong>（1926–1991）是爵士小号手。<em>Kind of Blue</em> 是他 1959 年 8 月 17 日由 Columbia 发行的录音室专辑，45:34，五首。1959 年 3 月 2 日和 4 月 22 日，他在纽约 Columbia 的 30th Street Studio 分两次把它录完，制作人是 Irving Townsend，用的是三轨磁带。</p>
         <ul>
-          <li>1998 年 1 月，她在墨尔本 Sing Sing Studio 录了大部分歌。Dirty Three 的 Mick Turner 弹吉他、Jim White 打鼓；Belinda Woods 在 He Turns Down 里吹长笛；Andrew Entsch 弹贝斯。</li>
-          <li>American Flag 用了倒放的 Beastie Boys《Paul Revere》鼓采样；Say 加了雷声；Colors and the Kids 是录音室里的钢琴即兴；Cross Bones Style 写她在非洲遇到的两个睡在树上的孩子。</li>
-          <li>它常被归为 indie rock / slowcore；但“慢”不是没内容——是让每个字、每一下鼓都留在房间里。</li>
-          <li>后来它被看作 90 年代独立摇滚的重要唱片；别带“经典”的压力听，先听一个人怎么在半夜把恐惧唱成歌。</li>
+          <li><strong>六重奏：</strong>Miles Davis（小号）、John Coltrane（次中音萨克斯）、Cannonball Adderley（中音萨克斯）、Bill Evans（钢琴）、Paul Chambers（贝斯）、Jimmy Cobb（鼓）。Freddie Freeloader 的钢琴换成 Wynton Kelly；Cannonball 在 Blue in Green 里没有上场。</li>
+          <li><strong>为什么叫 modal jazz：</strong>Davis 想离开 bebop 密集的和弦进行，改用调式——只给乐手几组音阶和旋律草稿，让他们在一个调式里待很久、慢慢把话说出来。原版内页文案由 Bill Evans 撰写；他回忆 Davis 只在录音前几小时才想好这些“设定”。</li>
+          <li><strong>几乎没排练，但不是一遍过：</strong>乐手们到录音室时对要录什么所知不多。只有 Flamenco Sketches 第一遍就完整录成，而那个版本不是母带，后来收进 1997 年再版作为加曲；我们这周听的是五首正式母带。</li>
+          <li><strong>后来：</strong>它常被看作爵士史上最重要的唱片之一，影响远远超出爵士，摇滚和古典音乐人也从里面取东西。2002 年它入选美国国会图书馆国家录音登记处。别被“最伟大”压住，这周只当是一次离摇滚远一点的旁听。</li>
         </ul>
       </div>
     </details>
@@ -763,19 +806,19 @@
     <details open>
       <summary>导读：听这张时，耳朵可以放在哪</summary>
       <div class="bg-body">
-        <p><strong>核心：</strong>Chan Marshall（唱 / 吉他 / 钢琴），Mick Turner（吉他），Jim White（鼓），Belinda Woods（长笛），Andrew Entsch（贝斯）。大部分歌是 Chan 边唱边弹、乐队再叠上去的；所以声音像在一个房间里，而不是在舞台上。</p>
+        <p><strong>核心：</strong>没有主唱，没有歌词，五首曲子一共 45 分半。每首只给乐手一点点框架，剩下全是现场对话：谁先说、说多久、什么时候停、把位置让给谁。</p>
         <ul>
-          <li><strong>人声：</strong>贴麦、气声、有时像说话。Metal Heart 的高音不是炫技，是情绪顶到边；Colors and the Kids 的“Yellow hair, you are such a funny bear”像哄人，也像自言自语。</li>
-          <li><strong>吉他：</strong>Mick Turner 的线条不抢主唱，常常只留一根弦、一个颤音；American Flag 的鼓是倒着的，吉他反而很直。不要找 riff，听“留白”。</li>
-          <li><strong>钢琴：</strong>Colors and the Kids 是整张唯一钢琴主导的歌；听左手的低音、踏板的余响，以及她唱到句尾时手有没有停。</li>
-          <li><strong>节奏：</strong>Jim White 的鼓不推，像人在房间里走路；Moonshiner 的传统旋律被唱得很慢；slowcore 的“慢”是让你听见换气。</li>
-          <li><strong>乐理小词：slowcore / dynamic / timbre。</strong>slowcore 是慢速、克制的独立摇滚；dynamic 是音量对比；timbre 是同一音量下的质地。这张靠 timbre 和 dynamic，不靠副歌。</li>
+          <li><strong>小号（Miles Davis）：</strong>不靠飙高音，靠音色、弱音器和停顿。他常吹完一句就留一大片空，像在跟乐队聊天，而不是独白。注意 All Blues 里加了弱音器之后那种“闷着”的声音。</li>
+          <li><strong>两把萨克斯：</strong>Coltrane 的次中音更密、更急，像一口气想说完很多；Cannonball 的中音更圆、更松，带布鲁斯味。两人在 So What 和 All Blues 里都有独奏，对比着听。Blue in Green 里只有 Coltrane。</li>
+          <li><strong>钢琴：</strong>Bill Evans 的触键轻、留白多，常把小和弦铺在底下，Blue in Green 里几乎和小号一样是主角；Freddie Freeloader 换成 Wynton Kelly，味道立刻更蓝、更跳。</li>
+          <li><strong>贝斯与鼓：</strong>Paul Chambers 的贝斯短句是 So What 和 All Blues 的发动机——先听见它，再听别人怎么在上面走；Jimmy Cobb 的鼓刷不抢戏，像给独奏者铺了一块地毯。</li>
+          <li><strong>乐理小词：modal jazz / riff / 6/8。</strong>modal jazz 是以调式（一组音阶）而不是一连串和弦作为即兴的地基；riff 是短小反复的乐句；All Blues 是 6/8 拍，每小节六个八分音符，听起来像三拍子的摇摆。</li>
         </ul>
-        <p><strong>一个听点：</strong>不要等“高潮”。听每一句唱完后，房间还剩下什么声音；听鼓什么时候停下来。</p>
+        <p><strong>一个听点：</strong>不要等副歌。挑一个乐手跟着他走：他从哪里开始、在哪里停、把话交给了谁。走神了也没关系，再回到贝斯的那两个音。</p>
       </div>
     </details>
   </section><section class="review" id="review" aria-label="本周回顾">
-    <div class="kicker">周日 12/13 · 00:00 · 3 分钟</div>
+    <div class="kicker">周日 12/27 · 听完第三晚 · 3 分钟</div>
     <h2>把这一周收起来。</h2>
     <p>不用写乐评。给个星，选一首最爱的，留一个瞬间。下周的你会感谢现在的你。</p>
 
@@ -792,32 +835,26 @@
       <label for="favorite">最爱的一首</label>
       <select id="favorite">
         <option value="">还没有 / 选不出</option>
-        <option>American Flag</option>
-        <option>He Turns Down</option>
-        <option>No Sense</option>
-        <option>Say</option>
-        <option>Metal Heart</option>
-        <option>Back of Your Head</option>
-        <option>Moonshiner</option>
-        <option>You May Know Him</option>
-        <option>Colors and the Kids</option>
-        <option>Cross Bones Style</option>
-        <option>Peking Saint</option>
+        <option>So What</option>
+        <option>Freddie Freeloader</option>
+        <option>Blue in Green</option>
+        <option>All Blues</option>
+        <option>Flamenco Sketches</option>
       </select>
     </div>
     <div class="print-only print-favorite">最爱的一首：____________________________</div>
 
     <div class="field">
-      <label for="r-what">这张专辑在讲什么？用三行。</label>
-      <textarea id="r-what" rows="3" placeholder="不用准确。写下你听到的那个版本。"></textarea>
+      <label for="r-what">这张专辑给你的感觉，用三行。</label>
+      <textarea id="r-what" rows="3" placeholder="不用懂爵士。写下你听到的那个版本。"></textarea>
     </div>
     <div class="field">
       <label for="r-moment">哪一个瞬间让你想重听 / 走神？</label>
-      <textarea id="r-moment" rows="2" placeholder="一个乐器、一句词、一个转弯都可以。"></textarea>
+      <textarea id="r-moment" rows="2" placeholder="一个乐器、一段独奏、一个转弯都可以。"></textarea>
     </div>
     <div class="field">
       <label for="r-next">下周想更靠近什么？</label>
-      <textarea id="r-next" rows="2" placeholder="更安静 / 更实验 / 更流行 / 更重一点 / 说不好"></textarea>
+      <textarea id="r-next" rows="2" placeholder="回摇滚 / 再来点爵士 / 更安静 / 更实验 / 说不好"></textarea>
     </div>
 
     <div class="review-actions">
@@ -835,13 +872,13 @@
     <h3>这个网址怎么用</h3>
     <ol>
       <li>把 <a href="https://reze-flower.github.io/rock-ritual/">这个网址</a> 收藏到手机书签（或加到主屏幕）；每周都是同一个网址，内容由 DSH 更新。</li>
-      <li>每晚点“开始”，20 分钟后会响一声；听完勾选、写一句。</li>
+      <li>每晚先在计时器选好时长，再点“开始”；到点会响一声，听完勾选、写一句。</li>
       <li>听完后回来（周日）给星、选最爱、生成回顾码，复制回 DSH。</li>
       <li>下一张专辑只在你反馈后单独推荐，不提前排 12 张。</li>
     </ol>
-    <p><strong>如果周三没听完：</strong>不补作业，顺延到下周前两晚；下一张专辑顺延一周。仪式比进度重要。</p>
+    <p><strong>如果哪晚没听完：</strong>不补作业，顺延到下周前两晚；下一张专辑顺延一周。仪式比进度重要。</p>
     <div class="fine">
-      曲目时长来自 Wikipedia 的 *Moon Pix* 版本；网易云上以实际曲目为准。
+      曲目时长来自 Wikipedia 的 <em>Kind of Blue</em> 原版（1959）曲目表；网易云上以实际曲目为准。
       笔记保存在你手机浏览器的 localStorage 里；换手机/清缓存会丢，重要内容请生成回顾码或抄到备忘录。
     </div>
   </footer>
@@ -851,8 +888,8 @@
 (function () {
   "use strict";
 
-  var STORAGE_KEY = "rock-ritual:2026-W50";
-  var TOTAL = 20 * 60;
+  var STORAGE_KEY = "rock-ritual:2026-W52";
+  var TOTAL = 23 * 60;
 
   var defaultState = {
     checked: {},
@@ -994,8 +1031,8 @@
     }
     var payload = {
       v: 1,
-      week: "2026-W50",
-      album: "Cat Power — Moon Pix",
+      week: "2026-W52",
+      album: "Miles Davis — Kind of Blue",
       stars: state.stars,
       favorite: state.favorite || null,
       checked: state.checked,
@@ -1003,7 +1040,7 @@
       review: state.review,
       updatedAt: new Date().toISOString()
     };
-    var code = "RR1|2026-W50|" + toBase64(JSON.stringify(payload));
+    var code = "RR1|2026-W52|" + toBase64(JSON.stringify(payload));
     codeEl.value = code;
     codeWrap.classList.add("show");
     codeStatus.textContent = "已生成。复制后发回 DSH。";
@@ -1037,13 +1074,14 @@
     }
   });
 
-  /* ---------- 20 分钟计时器 ---------- */
+  /* ---------- 听歌计时器（按夜晚选择时长） ---------- */
 
   var timeEl = document.getElementById("timer-time");
   var statusEl = document.getElementById("timer-status");
   var fillEl = document.getElementById("timer-fill");
   var toggleBtn = document.getElementById("timer-toggle");
   var resetBtn = document.getElementById("timer-reset");
+  var presetEl = document.getElementById("timer-preset");
 
   var remaining = TOTAL;
   var running = false;
@@ -1097,7 +1135,7 @@
     if (remaining <= 0) {
       stopTicker();
       toggleBtn.textContent = "重新开始";
-      statusEl.textContent = "20 分钟到了。写一句，然后睡。";
+      statusEl.textContent = Math.round(TOTAL / 60) + " 分钟到了。写一句，然后睡。";
       beep();
     }
   }
@@ -1134,6 +1172,17 @@
     statusEl.textContent = "按开始，然后去听。到时间会响一声。";
     paintTimer();
   });
+
+  if (presetEl) {
+    presetEl.addEventListener("change", function () {
+      stopTicker();
+      TOTAL = Math.max(1, parseInt(presetEl.value, 10) || 20) * 60;
+      remaining = TOTAL;
+      toggleBtn.textContent = "开始";
+      statusEl.textContent = "按开始，然后去听。到时间会响一声。";
+      paintTimer();
+    });
+  }
 
   document.addEventListener("visibilitychange", function () {
     if (document.visibilityState === "visible" && running) tick();
