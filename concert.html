@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#08101c">
+<title>特殊任务 · 明晚音乐会预习｜维也纳皇家交响乐团 2027 新年音乐会</title>
+<style>
+  :root{
+    --bg:#08101c; --bg-2:#0d1828; --card:#121f32;
+    --ink:#f4efe2; --muted:#94a3b8; --soft:#c9d0da;
+    --gold:#e0bd7a; --gold-2:#f5dda6; --line:rgba(224,189,122,.22);
+    --serif:"Songti SC","Noto Serif SC","STSong","SimSun",Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    --mono:"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;color:var(--ink);font-family:var(--sans);line-height:1.6;
+    background:
+      radial-gradient(900px 500px at 92% -6%, rgba(224,189,122,.15), transparent 60%),
+      radial-gradient(700px 420px at -8% 28%, rgba(58,99,170,.16), transparent 62%),
+      var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  a{color:var(--gold-2)}
+  .topbar{
+    position:sticky;top:0;z-index:80;
+    background:rgba(7,14,26,.88);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(224,189,122,.18);
+  }
+  .topbar-inner{
+    max-width:1040px;margin:0 auto;padding:10px 22px;
+    display:flex;justify-content:space-between;align-items:center;gap:10px;
+    font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;color:var(--gold);
+  }
+  #mini-count{
+    letter-spacing:.06em;color:var(--ink);white-space:nowrap;
+    background:rgba(224,189,122,.12);border:1px solid var(--line);
+    border-radius:999px;padding:3px 10px;font-size:.7rem;
+  }
+  .hero{
+    position:relative;overflow:hidden;
+    padding:52px 22px 34px;border-bottom:1px solid var(--line);
+    background:
+      radial-gradient(760px 380px at 88% -10%, rgba(224,189,122,.19), transparent 62%),
+      radial-gradient(560px 340px at 0% 30%, rgba(58,99,170,.18), transparent 65%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:repeating-linear-gradient(180deg, transparent 0 37px, rgba(224,189,122,.04) 37px 38px);
+    -webkit-mask-image:linear-gradient(180deg, rgba(0,0,0,.9), transparent 86%);
+    mask-image:linear-gradient(180deg, rgba(0,0,0,.9), transparent 86%);
+  }
+  .hero-inner{position:relative;z-index:1;max-width:1040px;margin:0 auto}
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin-bottom:24px}
+  .eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;color:var(--gold)}
+  .stamp{
+    font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;color:var(--ink);
+    border:1px solid var(--line);border-radius:999px;padding:5px 12px;
+    background:rgba(224,189,122,.06);
+  }
+  h1{
+    font-family:var(--serif);font-weight:800;color:#f8f3e6;
+    font-size:clamp(2.45rem,7.4vw,4.8rem);line-height:1.1;letter-spacing:.01em;
+    margin:0 0 20px;
+  }
+  h1 em{
+    font-style:normal;color:var(--gold-2);position:relative;white-space:nowrap;
+  }
+  h1 em::after{
+    content:"";position:absolute;left:0;right:0;bottom:.05em;height:.08em;
+    background:linear-gradient(90deg,var(--gold),transparent);opacity:.75;
+  }
+  .lede{max-width:780px;font-size:1.04rem;line-height:1.95;color:#d8d2c4;margin:0 0 18px}
+  .lede strong{color:#fff7e6}
+  .credits{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0 0 24px}
+  .credits span{
+    font-size:.78rem;color:#d3cab7;border:1px solid rgba(224,189,122,.16);
+    background:rgba(255,255,255,.028);border-radius:8px;padding:6px 10px;
+  }
+  .credits b{color:var(--gold);font-weight:600;margin-right:4px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+  .chip{
+    font-size:.78rem;color:#e7dfcd;padding:5px 11px;border-radius:999px;
+    border:1px solid rgba(224,189,122,.2);background:rgba(224,189,122,.07);
+  }
+  .progress-box{
+    max-width:660px;padding:15px 18px;border-radius:14px;
+    border:1px solid var(--line);background:rgba(255,255,255,.032);
+  }
+  .progress-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .progress-title{font-size:.82rem;color:#d9d2c0;letter-spacing:.02em}
+  .progress-title #count{font-family:var(--mono);color:var(--gold-2);margin-left:8px;letter-spacing:.04em}
+  .progress-title #count b{font-weight:700;color:#fff}
+  .reset{
+    font:inherit;font-size:.72rem;color:var(--muted);background:transparent;
+    border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:3px 10px;cursor:pointer;
+  }
+  .reset:hover{color:var(--ink);border-color:rgba(255,255,255,.3)}
+  .bar{height:6px;background:rgba(255,255,255,.08);border-radius:99px;overflow:hidden;margin-top:11px}
+  .bar span{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#c4974d,#f5dda6);transition:width .35s ease}
+  main{max-width:1040px;margin:0 auto;padding:34px 22px 70px}
+  .plan{
+    padding:26px 24px;border-radius:20px;border:1px solid var(--line);
+    background:linear-gradient(135deg, rgba(224,189,122,.10), rgba(224,189,122,.025));
+  }
+  .plan h2{margin:0;font-family:var(--serif);font-size:1.55rem;color:#fbf5e6;letter-spacing:.01em}
+  .plan-sub{margin:8px 0 20px;color:#aeb9c8;font-size:.94rem;line-height:1.85}
+  .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .steps li{
+    display:flex;gap:12px;padding:16px;border-radius:14px;
+    background:rgba(8,16,28,.55);border:1px solid rgba(224,189,122,.14);
+  }
+  .step-no{
+    flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    background:var(--gold);color:#1a1206;font-family:var(--mono);font-weight:700;font-size:.9rem;
+  }
+  .steps h3{margin:2px 0 8px;font-size:.98rem;color:#fbf5e6;line-height:1.6}
+  .steps h3 small{
+    display:inline-block;margin-left:6px;vertical-align:1px;white-space:nowrap;
+    font-family:var(--mono);font-size:.66rem;font-weight:500;color:var(--gold);
+    background:rgba(224,189,122,.1);border:1px solid rgba(224,189,122,.25);border-radius:99px;padding:2px 7px;
+  }
+  .steps p{margin:0;font-size:.86rem;line-height:1.82;color:#b8c2d0}
+  .steps a{color:var(--gold-2);text-decoration:none;border-bottom:1px dotted rgba(224,189,122,.5)}
+  .steps a:hover{border-bottom-style:solid}
+  .gold{color:var(--gold-2)}
+  .program{margin-top:44px}
+  .part-head{display:flex;align-items:baseline;gap:12px;margin:0 0 16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+  .part-no{font-family:var(--mono);font-size:.74rem;letter-spacing:.18em;color:var(--gold)}
+  .part-head h2{margin:0;font-family:var(--serif);font-size:1.7rem;color:#fbf5e6;letter-spacing:.02em}
+  .part-count{margin-left:auto;font-family:var(--mono);font-size:.76rem;color:var(--muted);white-space:nowrap}
+  .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+  .card{
+    position:relative;display:flex;flex-direction:column;scroll-margin-top:64px;
+    padding:20px 20px 15px;border-radius:18px;
+    background:linear-gradient(180deg,#121f32 0%,#0d1828 100%);
+    border:1px solid rgba(224,189,122,.16);
+    transition:border-color .2s ease, background .2s ease, box-shadow .2s ease;
+  }
+  .card:hover{border-color:rgba(224,189,122,.38)}
+  .card:target{box-shadow:0 0 0 2px rgba(224,189,122,.4)}
+  .card.done{
+    border-color:rgba(224,189,122,.62);
+    background:linear-gradient(180deg,#1a2536 0%,#111c2c 100%);
+  }
+  .card-top{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+  .num{
+    flex:none;width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+    font-family:var(--mono);font-weight:700;font-size:.78rem;letter-spacing:.02em;
+    color:var(--gold);border:1px solid rgba(224,189,122,.42);background:rgba(224,189,122,.06);
+    transition:all .2s ease;
+  }
+  .card.done .num{background:var(--gold);color:#15100a;border-color:var(--gold)}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+  .tag{
+    font-size:.68rem;letter-spacing:.03em;color:#d2c9b6;white-space:nowrap;
+    background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);border-radius:6px;padding:3px 7px;
+  }
+  .dur{margin-left:auto;padding-left:6px;font-family:var(--mono);font-size:.7rem;color:var(--muted);white-space:nowrap}
+  .card h3.title{margin:0 0 4px;font-family:var(--serif);font-weight:700;font-size:1.42rem;line-height:1.38;color:#fbf5e6;letter-spacing:.01em}
+  .who{margin:0 0 14px;font-size:.78rem;line-height:1.7;letter-spacing:.02em;color:var(--gold)}
+  .listen-for{
+    flex:1;margin-bottom:12px;padding:11px 13px 12px;border-radius:12px;
+    background:rgba(255,255,255,.032);border:1px solid rgba(255,255,255,.055);
+  }
+  .listen-for h4{margin:0 0 6px;font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.16em;color:var(--gold)}
+  .listen-for ul{margin:0;padding:0 0 0 16px;font-size:.9rem;line-height:1.84;color:#d8dce3}
+  .listen-for li{margin:0 0 4px}
+  .listen-for li:last-child{margin-bottom:0}
+  .listen-for li::marker{color:var(--gold)}
+  .hook{
+    margin:0 0 14px;padding:9px 12px;border-radius:0 10px 10px 0;border-left:3px solid var(--gold);
+    background:rgba(224,189,122,.095);color:#f5e8cc;font-size:.88rem;line-height:1.78;
+  }
+  .hook span{
+    display:inline-block;margin-right:7px;vertical-align:1px;font-family:var(--mono);font-weight:700;
+    font-size:.64rem;letter-spacing:.08em;color:#1a1206;background:var(--gold);border-radius:4px;padding:1px 6px;
+  }
+  .card-actions{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
+  .check{display:inline-flex;align-items:center;gap:8px;padding:6px 2px;font-size:.84rem;color:#e9e2d0;cursor:pointer;-webkit-user-select:none;user-select:none;position:relative}
+  .check input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+  .check .box{
+    flex:none;width:20px;height:20px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;
+    border:1.5px solid rgba(224,189,122,.55);background:rgba(8,16,28,.6);transition:all .15s ease;
+  }
+  .check .box::after{
+    content:"";width:9px;height:5px;border-left:2px solid #1a1206;border-bottom:2px solid #1a1206;
+    transform:rotate(-45deg) translate(0,-1px) scale(0);transition:transform .15s ease;
+  }
+  .check input:checked + .box{background:var(--gold);border-color:var(--gold)}
+  .check input:checked + .box::after{transform:rotate(-45deg) translate(0,-1px) scale(1)}
+  .check input:focus-visible + .box{outline:2px solid var(--gold-2);outline-offset:2px}
+  .card.done .check{color:var(--gold-2)}
+  .search{font-size:.78rem;color:var(--gold-2);text-decoration:none;white-space:nowrap;padding:5px 0;border-bottom:1px dashed rgba(224,189,122,.45)}
+  .search:hover{color:#fff;border-bottom-color:#fff;border-bottom-style:solid}
+  .intermission{
+    margin:34px 0;padding:24px 18px;text-align:center;border-radius:12px;
+    border-top:1px dashed rgba(224,189,122,.35);border-bottom:1px dashed rgba(224,189,122,.35);
+    background:linear-gradient(90deg,transparent,rgba(224,189,122,.065),transparent);
+  }
+  .intermission span{font-family:var(--mono);font-size:.68rem;letter-spacing:.3em;color:var(--gold)}
+  .intermission h3{margin:6px 0 6px;font-family:var(--serif);font-size:1.5rem;color:#fbf5e6}
+  .intermission p{margin:0 auto;max-width:640px;font-size:.86rem;line-height:1.8;color:var(--muted)}
+  .pack{
+    margin-top:44px;padding:24px;border-radius:20px;
+    border:1px solid var(--line);background:rgba(255,255,255,.025);
+  }
+  .pack h2{margin:0 0 14px;font-family:var(--serif);font-size:1.5rem;color:#fbf5e6}
+  .pack ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+  .pack li{position:relative;padding-left:17px;font-size:.88rem;line-height:1.85;color:#c7cfda}
+  .pack li::before{content:"◆";position:absolute;left:0;top:0;color:var(--gold);font-size:.52rem;line-height:3}
+  .pack strong{color:#f6efdd}
+  footer{margin-top:36px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07);color:#7f8b9c;font-size:.76rem;line-height:1.95}
+  footer p{margin:0 0 4px}
+  @media (max-width: 860px){
+    .steps{grid-template-columns:1fr}
+    .steps li{padding:14px}
+  }
+  @media (max-width: 740px){
+    .cards{grid-template-columns:1fr;gap:14px}
+    .hero{padding:38px 18px 28px}
+    main{padding:26px 18px 56px}
+    .plan{padding:20px 16px}
+    .pack{padding:20px 16px}
+    .pack ul{grid-template-columns:1fr}
+    .part-count{font-size:.68rem}
+    .lede{font-size:.98rem}
+  }
+  @media (max-width: 380px){
+    .dur{display:none}
+  }
+  @media print{
+    .topbar,.card-actions,.reset,.plan-sub a{display:none!important}
+    body{background:#fff!important;color:#111}
+    .hero,.card,.plan,.pack,.intermission{background:#fff!important;border-color:#bbb!important}
+    h1,h1 em,.plan h2,.part-head h2,.intermission h3,.card h3.title,.pack h2,.steps h3,.hook,strong{color:#111!important}
+    .lede,.steps p,.listen-for ul,.pack li,.hook,.who,.who,.intermission p{color:#222!important}
+    .credits span,.tag,.chip,.eyebrow,.part-no,.num,.who{color:#333!important;border-color:#aaa!important}
+    .card{break-inside:avoid;page-break-inside:avoid}
+    .cards{grid-template-columns:1fr 1fr}
+    .progress-box{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>SPECIAL MISSION · 12.29</span>
+    <span id="mini-count" aria-live="polite">0 / 13 已听</span>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="meta-row">
+      <span class="eyebrow">SPECIAL MISSION · 音乐会预习</span>
+      <span class="stamp">2026.12.29 · 深圳</span>
+    </div>
+    <h1>明晚，<br><em>听懂</em>这 13 首。</h1>
+    <p class="lede">
+      明天（12/29）去听 <strong>维也纳皇家交响乐团 2027 新年音乐会</strong>。
+      这页不是乐理考卷——只帮你用今晚的一小时，和明晚要听到的 13 首曲子先混个脸熟。
+    </p>
+    <div class="credits">
+      <span><b>指挥</b>达里乌斯·米库尔斯基</span>
+      <span><b>女高音</b>安娜·森达·皮门特尔</span>
+      <span><b>首席小提琴</b>卢卡什·亚努什凯维奇</span>
+    </div>
+    <div class="chips">
+      <span class="chip">13 首 · 上半场 6 / 下半场 7</span>
+      <span class="chip">全场音乐约 85 分钟</span>
+      <span class="chip">今晚预习约 45–60 分钟</span>
+      <span class="chip">不需要乐理基础</span>
+    </div>
+    <div class="progress-box">
+      <div class="progress-head">
+        <div class="progress-title">今晚预习进度 <span id="count" aria-live="polite"><b>0</b> / 13 首</span></div>
+        <button type="button" class="reset" id="reset">清空</button>
+      </div>
+      <div class="bar" aria-hidden="true"><span id="bar-fill"></span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="plan" aria-label="今晚的预习路线">
+    <h2>今晚只有一轮，这样听</h2>
+    <p class="plan-sub">不用每首都从第一个音抠到最后一个音。按下面三挡来，合计约 45–60 分钟；音乐一响能认出它，就算过关。</p>
+    <ol class="steps">
+      <li>
+        <span class="step-no">1</span>
+        <div>
+          <h3>先认 5 段主旋律 <small>约 15 分钟</small></h3>
+          <p>先听最上口的：<a href="#p1">《春节序曲》</a>、<a href="#p6">《地狱中的奥菲欧》</a>、<a href="#p8">《天鹅湖》圆舞曲</a>、<a href="#p10">《哈巴涅拉》</a>、<a href="#p12">《春之声》</a>。每首 1–2 分钟就够，听出味道就换下一首。</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-no">2</span>
+        <div>
+          <h3>按节目单顺序过一遍 <small>约 45–50 分钟</small></h3>
+          <p>今晚只做一次：从 01 往下听到 13，不用单曲循环。每听完一首就点卡片上的“已听”；不太有感觉的，只看“一句话记忆点”。</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-no">3</span>
+        <div>
+          <h3>明早出门前 3 分钟 <small>速记卡</small></h3>
+          <p>不重听：把下面已听卡片里的<span class="gold">“一句话记忆点”</span>扫一遍。中场休息时，下半场的 7 首会像见熟人。</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="program" aria-label="节目单">
+    <div class="part-head">
+      <span class="part-no">PART I</span>
+      <h2>上半场</h2>
+      <span class="part-count">6 首 · 约 38 分钟</span>
+    </div>
+    <div class="cards">
+      <article class="card" id="p1" data-piece="p1">
+        <div class="card-top">
+          <span class="num">01</span>
+          <span class="tags"><span class="tag">开场曲</span><span class="tag">中国管弦乐</span></span>
+          <span class="dur">约 5–6 分钟</span>
+        </div>
+        <h3 class="title">《春节序曲》</h3>
+        <p class="who">李焕之 · 《春节组曲》第一乐章 · 1950 年代</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>铜管、打击乐先把过年的热闹敲出来；随后弦乐和木管接过秧歌调子，气氛一下轻快起来。</li><li>中间有一段舒展、歌唱性的慢板，像热闹里忽然喘口气；之后主题再冲回来，结尾更响更快。</li><li>留意打击乐（锣鼓）怎样把整个乐队往前推。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>整场的“开门红”：先把过年的锣鼓敲进脑子里。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p1"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E6%9D%8E%E7%84%95%E4%B9%8B%20%E6%98%A5%E8%8A%82%E5%BA%8F%E6%9B%B2&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+      <article class="card" id="p2" data-piece="p2">
+        <div class="card-top">
+          <span class="num">02</span>
+          <span class="tags"><span class="tag">歌剧序曲</span></span>
+          <span class="dur">约 5 分钟</span>
+        </div>
+        <h3 class="title">《〈狄托的仁慈〉序曲》</h3>
+        <p class="who">莫扎特 · K. 621 · 1791 · 莫扎特最后一部歌剧</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>开头是庄重的号角与定音鼓，随后弦乐迈着四方步接上——像一场皇家典礼的入场式。</li><li>整体明亮、端正、有分寸，没有太多戏剧冲突，只是把歌剧院的大门郑重推开。</li><li>这是莫扎特晚年为布拉格加冕庆典写的歌剧，序曲只有五分钟上下。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>记住两件事：莫扎特的最后一部歌剧，以及“典礼入场曲”的步伐。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p2"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E8%8E%AB%E6%89%8E%E7%89%B9%20%E7%8B%84%E6%89%98%E7%9A%84%E4%BB%81%E6%85%88%20%E5%BA%8F%E6%9B%B2&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+      <article class="card" id="p3" data-piece="p3">
+        <div class="card-top">
+          <span class="num">03</span>
+          <span class="tags"><span class="tag">歌剧选段</span><span class="tag">女声</span></span>
+          <span class="dur">约 3 分钟</span>
+        </div>
+        <h3 class="title">《你们可知道什么是爱情》</h3>
+        <p class="who">莫扎特 · 选自《费加罗的婚礼》K. 492 · 1786</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>唱的凯鲁比诺（Cherubino）是伯爵府里情窦初开的少年，由女声反串——这叫“裤装角色”。</li><li>旋律起初羞怯、欲言又止，像鼓足勇气才问出口；越往后越流畅，把心动全唱了出来。</li><li>乐队很轻，主要是弦乐和木管托着人声；盯着那句“你们可知道什么是爱情”听就会跟住。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>一首少年的心动自白：全场最软、最近的一首。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p3"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E8%8E%AB%E6%89%8E%E7%89%B9%20%E4%BD%A0%E4%BB%AC%E5%8F%AF%E7%9F%A5%E9%81%93%E4%BB%80%E4%B9%88%E6%98%AF%E7%88%B1%E6%83%85&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+      <article class="card" id="p4" data-piece="p4">
+        <div class="card-top">
+          <span class="num">04</span>
+          <span class="tags"><span class="tag">小提琴与乐队</span><span class="tag">炫技</span></span>
+          <span class="dur">约 9–10 分钟</span>
+        </div>
+        <h3 class="title">《引子与回旋随想曲》</h3>
+        <p class="who">圣-桑 · Op. 28 · 1863 · 为萨拉萨蒂而作</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>先说“引子”：小提琴先低声独白，忧郁、缓慢，乐队在下面轻轻铺着。</li><li>然后进入“回旋曲”：一个轻快、带西班牙舞味的主题反复回来，中间不断插进新的炫技段。</li><li>盯住独奏小提琴：快速跑动、跳弓、双音、泛音等高难度技巧都可能出现——这是上半场最像吉他英雄 solo 的几分钟。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>前半段是独白，后半段像小提琴在舞台上开始飞奔。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p4"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E5%9C%A3%E6%A1%91%20%E5%BC%95%E5%AD%90%E4%B8%8E%E5%9B%9E%E6%97%8B%E9%9A%8F%E6%83%B3%E6%9B%B2%20%E5%B0%8F%E6%8F%90%E7%90%B4&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+      <article class="card" id="p5" data-piece="p5">
+        <div class="card-top">
+          <span class="num">05</span>
+          <span class="tags"><span class="tag">轻歌剧选段</span><span class="tag">女声</span></span>
+          <span class="dur">约 6 分钟</span>
+        </div>
+        <h3 class="title">《维利亚之歌》</h3>
+        <p class="who">莱哈尔 · 选自《风流寡妇》· 1905</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>一首用圆舞曲节奏讲的森林传说：仙女维利亚让走进森林的人都着了迷。</li><li>开头很轻，像在耳边讲故事；越唱越铺开，从“传说里的她”慢慢唱到自己的心事。</li><li>留意独奏小提琴的穿插：它像回声，在女声旁边绕来绕去。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>圆舞曲版的森林童话：悄悄开口，越唱越大。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p5"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E8%8E%B1%E5%93%88%E5%B0%94%20%E7%BB%B4%E5%88%A9%E4%BA%9A%E4%B9%8B%E6%AD%8C&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+      <article class="card" id="p6" data-piece="p6">
+        <div class="card-top">
+          <span class="num">06</span>
+          <span class="tags"><span class="tag">轻歌剧序曲</span><span class="tag">康康舞</span></span>
+          <span class="dur">约 9 分钟</span>
+        </div>
+        <h3 class="title">《〈地狱中的奥菲欧〉序曲》</h3>
+        <p class="who">奥芬巴赫 · 轻歌剧 · 1858</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>奥芬巴赫把希腊神话改成一场闹剧：冥界大冒险，音乐一点不悲壮，反而全是调皮。</li><li>序曲把剧中最上口的旋律串起来；最出名的是那段康康舞曲（Galop infernal）。</li><li>听到“哒—哒—哒”的康康舞旋律就跟着点头，它通常在后段把气氛彻底点燃。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>记住那段康康舞：上半场最淘气、最上头的一段。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p6"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E5%A5%A5%E8%8A%AC%E5%B7%B4%E8%B5%AB%20%E5%9C%B0%E7%8B%B1%E4%B8%AD%E7%9A%84%E5%A5%A5%E8%8F%B2%E6%AC%A7%20%E5%BA%8F%E6%9B%B2&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="intermission">
+      <span>INTERMISSION</span>
+      <h3>中场休息</h3>
+      <p>喝口水，看一眼下半场的 7 个标题——它们全是舞曲、组曲和选段，比上半场更“上口”。</p>
+    </div>
+
+    <div class="part-head">
+      <span class="part-no">PART II</span>
+      <h2>下半场</h2>
+      <span class="part-count">7 首 · 约 48 分钟</span>
+    </div>
+    <div class="cards">
+      <article class="card" id="p7" data-piece="p7">
+        <div class="card-top">
+          <span class="num">07</span>
+          <span class="tags"><span class="tag">轻歌剧序曲</span><span class="tag">圆舞曲</span></span>
+          <span class="dur">约 8–9 分钟</span>
+        </div>
+        <h3 class="title">《〈蝙蝠〉序曲》</h3>
+        <p class="who">小约翰·施特劳斯 · 轻歌剧《蝙蝠》· 1874</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>开场神神秘秘、压低声音；随后像整座维也纳舞厅突然亮灯——圆舞曲、波尔卡轮流登场。</li><li>它把全剧最好听的唱段串成一支“舞会预告片”，结尾又快又亮。</li><li>名字别误会：这是喜剧里的玩笑，不是恐怖故事。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>一场 8 分钟的维也纳舞会：先悄悄入场，再越转越快。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p7"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E5%B0%8F%E7%BA%A6%E7%BF%B0%E6%96%BD%E7%89%B9%E5%8A%B3%E6%96%AF%20%E8%9D%99%E8%9D%A0%E5%BA%8F%E6%9B%B2&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+      <article class="card" id="p8" data-piece="p8">
+        <div class="card-top">
+          <span class="num">08</span>
+          <span class="tags"><span class="tag">芭蕾舞剧</span><span class="tag">圆舞曲</span></span>
+          <span class="dur">约 7 分钟</span>
+        </div>
+        <h3 class="title">《天鹅湖》圆舞曲</h3>
+        <p class="who">柴可夫斯基 · 芭蕾舞剧《天鹅湖》Op. 20 · 第一幕</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>铜管先来一记亮相，弦乐随即拉开大旋律，三拍子像波浪一样一层层荡开。</li><li>这就是人们一听到“天鹅湖”就会想起的那段华丽舞会圆舞曲。</li><li>别跟《四小天鹅》搞混：后者是木管蹦蹦跳跳的短旋律，这首是大开大合的华尔兹。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>三拍子的大波浪——身体会比脑子先想转圈。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p8"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E6%9F%B4%E5%8F%AF%E5%A4%AB%E6%96%AF%E5%9F%BA%20%E5%A4%A9%E9%B9%85%E6%B9%96%20%E5%9C%86%E8%88%9E%E6%9B%B2&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+      <article class="card" id="p9" data-piece="p9">
+        <div class="card-top">
+          <span class="num">09</span>
+          <span class="tags"><span class="tag">管弦乐组曲</span><span class="tag">歌剧精选</span></span>
+          <span class="dur">约 12 分钟</span>
+        </div>
+        <h3 class="title">《卡门》组曲</h3>
+        <p class="who">比才 · 选自歌剧《卡门》的器乐选段</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>把歌剧里最出名的器乐段落抽出来，连成一组“无词精选”，常包括前奏曲、阿拉贡舞曲、间奏曲、斗牛士进行曲等。</li><li>前奏曲里的“命运动机”（一段往下走的音阶）很重要；斗牛士进行曲则神气十足，像在昂首踏步。</li><li>间奏曲的长笛独奏很安静，可以在狂欢里当一次深呼吸。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>没人在唱，但卡门里最火的旋律都在这里排队登场。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p9"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E6%AF%94%E6%89%8D%20%E5%8D%A1%E9%97%A8%E7%BB%84%E6%9B%B2&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+      <article class="card" id="p10" data-piece="p10">
+        <div class="card-top">
+          <span class="num">10</span>
+          <span class="tags"><span class="tag">歌剧选段</span><span class="tag">女声</span></span>
+          <span class="dur">约 4–5 分钟</span>
+        </div>
+        <h3 class="title">《哈巴涅拉》</h3>
+        <p class="who">比才 · 选自《卡门》· 卡门登场唱段</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>卡门第一次走出来唱的就是它：歌词把爱情比作一只不肯驯服的野鸟，谁也管不住。</li><li>节奏是著名的哈巴涅拉（Habanera），带一点拉丁舞步的慵懒；低音像脚步一样反复下行。</li><li>旋律里半音往下滑，听感有点“摇摇欲坠”的魅惑；后面合唱会跟着轻轻重复她的句子。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>当低音像舞步一样往下滑，你就知道卡门来了。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p10"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E6%AF%94%E6%89%8D%20%E5%93%88%E5%B7%B4%E6%B6%85%E6%8B%89&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+      <article class="card" id="p11" data-piece="p11">
+        <div class="card-top">
+          <span class="num">11</span>
+          <span class="tags"><span class="tag">歌剧选段</span><span class="tag">女声与合唱</span></span>
+          <span class="dur">约 4–5 分钟</span>
+        </div>
+        <h3 class="title">《吉普赛之歌》</h3>
+        <p class="who">比才 · 选自《卡门》· 第二幕</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>又译“波希米亚之歌”，是卡门和女友们在小酒馆里的舞蹈歌。</li><li>铃鼓一路叮当作响，速度越来越快、越来越野，像火苗被越扇越高。</li><li>哈巴涅拉是“慢热”，这首是“烧起来”：两首连着听，就是卡门的两副面孔。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>铃鼓一响，舞步加速——下半场最热的一把火。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p11"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E6%AF%94%E6%89%8D%20%E5%90%89%E6%99%AE%E8%B5%9B%E4%B9%8B%E6%AD%8C&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+      <article class="card" id="p12" data-piece="p12">
+        <div class="card-top">
+          <span class="num">12</span>
+          <span class="tags"><span class="tag">圆舞曲</span><span class="tag">春</span></span>
+          <span class="dur">约 7–8 分钟</span>
+        </div>
+        <h3 class="title">《春之声圆舞曲》</h3>
+        <p class="who">小约翰·施特劳斯 · Op. 410 · 1883</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>原本是写给女高音演唱的声乐圆舞曲，后来更常以管弦乐版上演——本场形式以现场为准。</li><li>旋律轻快跳跃，像春天一下子绽放；中间舒展下来，像春风吹过。</li><li>不用数拍子，跟着旋律晃就对了。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>如果说《蝙蝠》是夜色，这首就是清晨——轻盈、亮晶晶。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p12"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E5%B0%8F%E7%BA%A6%E7%BF%B0%E6%96%BD%E7%89%B9%E5%8A%B3%E6%96%AF%20%E6%98%A5%E4%B9%8B%E5%A3%B0%E5%9C%86%E8%88%9E%E6%9B%B2&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+      <article class="card" id="p13" data-piece="p13">
+        <div class="card-top">
+          <span class="num">13</span>
+          <span class="tags"><span class="tag">民歌</span><span class="tag">管弦乐</span></span>
+          <span class="dur">约 4 分钟</span>
+        </div>
+        <h3 class="title">《茉莉花》</h3>
+        <p class="who">江苏民歌 · 何仿采集整理 · 管弦乐改编</p>
+        <div class="listen-for">
+          <h4>听什么</h4>
+          <ul><li>你会哼的那首：好一朵美丽的茉莉花。这里用管弦乐（也可能有女声）重新包装，留意老旋律怎么变得盛大。</li><li>这首五声音阶的中国民歌曾被普契尼写进歌剧《图兰朵》，维也纳乐团奏它一点不违和。</li><li>放在新年音乐会上，它通常负责最后一句“宾至如归”和满场掌声。</li></ul>
+        </div>
+        <p class="hook"><span>一句话记忆点</span>全场用你从小会哼的旋律收尾——最稳的送分题。</p>
+        <div class="card-actions">
+          <label class="check"><input type="checkbox" data-done="p13"><span class="box" aria-hidden="true"></span><span>已听</span></label>
+          <a class="search" href="https://music.163.com/#/search/m/?s=%E8%8C%89%E8%8E%89%E8%8A%B1%20%E7%AE%A1%E5%BC%A6%E4%B9%90&amp;type=1" target="_blank" rel="noopener">网易云搜这首 ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="pack" aria-label="开工前速记">
+    <h2>开工前 60 秒小抄</h2>
+    <ul>
+      <li><strong>序曲</strong>：歌剧或轻歌剧开场前纯乐队的“开场曲”；剧情要等大幕拉开才开始。</li>
+      <li><strong>圆舞曲</strong>：三拍子（强—弱—弱），像坐在秋千上轻轻晃；<strong>哈巴涅拉</strong>：带附点的拉丁感舞步，重音常落在第二拍。</li>
+      <li><strong>组曲</strong>：把歌剧里最好听的段落串成一组器乐曲——不是从头演整部歌剧。</li>
+      <li><strong>裤装角色</strong>：《你们可知道》里的凯鲁比诺是少年男孩，由女声假扮演出。</li>
+      <li><strong>女声</strong>：本场标注女高音安娜·森达·皮门特尔；具体唱哪几首以现场为准。</li>
+      <li><strong>鼓掌</strong>：每首曲目之间可以鼓掌；一首作品内部不要鼓，等指挥转身谢幕再跟。</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>曲目与顺序按你提供的节目单截图整理；最终曲目、顺序与独唱/独奏安排以现场为准。各曲时长为常见录音的约数，实际速度因乐团与指挥而异。</p>
+    <p>“网易云搜这首”会打开搜索结果页，同一首曲子常有很多版本，认准作曲家与曲名即可；本页不内嵌音频。</p>
+    <p>勾选进度只保存在这台设备的浏览器里（localStorage）。特殊任务 · 2026.12.29 新年音乐会预习 · Rock Ritual</p>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var KEY = "rock-ritual:special:2026-12-29-newyear";
+  var boxes = Array.prototype.slice.call(document.querySelectorAll("input[data-done]"));
+  var countEl = document.getElementById("count");
+  var miniEl = document.getElementById("mini-count");
+  var fillEl = document.getElementById("bar-fill");
+  var resetEl = document.getElementById("reset");
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { state = {}; }
+
+  function paint() {
+    var n = 0;
+    boxes.forEach(function (b) {
+      if (b.checked) n++;
+      var card = b.closest(".card");
+      if (!card) return;
+      card.classList.toggle("done", b.checked);
+      var title = card.querySelector(".title").textContent;
+      b.setAttribute("aria-label", (b.checked ? "取消已听：" : "标记已听：") + title);
+    });
+    countEl.innerHTML = "<b>" + n + "</b> / " + boxes.length + " 首";
+    miniEl.textContent = n + " / " + boxes.length + " 已听";
+    fillEl.style.width = (boxes.length ? (n / boxes.length) * 100 : 0) + "%";
+  }
+
+  function save() {
+    var out = {};
+    boxes.forEach(function (b) { if (b.checked) out[b.getAttribute("data-done")] = true; });
+    try { localStorage.setItem(KEY, JSON.stringify(out)); } catch (e) { /* private mode */ }
+  }
+
+  boxes.forEach(function (b) {
+    if (state[b.getAttribute("data-done")]) b.checked = true;
+    b.addEventListener("change", function () { save(); paint(); });
+  });
+
+  resetEl.addEventListener("click", function () {
+    boxes.forEach(function (b) { b.checked = false; });
+    save();
+    paint();
+  });
+
+  paint();
+})();
+</script>
+</body>
+</html>
